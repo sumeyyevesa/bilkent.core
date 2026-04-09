@@ -1,0 +1,23 @@
+{
+  "name": "core",
+  "version": "1.0.0",
+  "private": true,
+  "description": "VESA Core - TRS",
+  "keywords": [],
+  "author": "VESA-İbrahim Halil SAKAR",
+  "license": "MIT",
+  "devDependencies": {
+    "@ui5/cli": "^2.9.3"
+  },
+  "ui5": {
+    "dependencies": []
+  },
+  "scripts": {
+    "buildFull": "ui5 build --config=ui5.yaml --clean-dest --dest dist",
+    "build": "ui5 build preload --config=ui5.yaml --clean-dest --dest dist",
+    "deployrc": "npm run build && npx nwabap upload"
+  },
+  "dependencies": {
+    "nwabap-ui5uploader": "^1.2.0"
+  }
+}

@@ -1,0 +1,116 @@
+.clearPaddingAndMargin>div {
+    padding: 0rem !important;
+    margin: 0rem !important;
+}
+
+.responsiveImage {
+    margin-top: 20px;
+    max-width: 90px;
+    max-height: 90px;
+    border-radius: 45px;
+}
+
+.appHeightClass {
+    height: calc(100vh - 6rem);
+}
+
+:root {
+    --turquoise: #00AFD2;
+    --navy-blue: #0A145A;
+    --red: #FA1414;
+    --gray-text: #A0AAB4;
+    --gray-button: #E4EAF0;
+    --black: #252525;
+    --white: #FFF;
+    --blue: #005AAA;
+    --sky-blue: #00789B;
+    --water: #AFE1FF;
+    --secondary-hover: #F6FCFE;
+    --shadow: #080F34;
+    --overlay: #00000099;
+    --degrade-text: linear-gradient(0deg, rgba(43, 54, 116, 1) 29%, rgba(0, 175, 210, 1) 74%);
+    --logo-blue: #00aabd;
+    --logo-red: #de3d28;
+
+}
+
+#shell-header-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    max-width: 15rem;
+    max-height: 7rem;
+}
+
+.sapUshellShell .sapMPageBgStandard {
+    background-color: var(--white);
+}
+
+.sapUshellShellBG.sapUiShellBackgroundImage {
+    background-image: #fff;
+    opacity: 1;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+
+.sapMBtnInner.sapMBtnEmphasized {
+    background-color: var(--turquoise) !important;
+    border-color: var(--water) !important;
+}
+
+.sapMRbSel .sapMRbBInn {
+    fill: var(--navy-blue);
+    stroke: none;
+}
+
+.sapMBtnBack,
+.sapMBtnTransparent,
+.sapMBtnDefault {
+    background-image: none;
+    background-color: transparent;
+    border-color: var(--overlay) !important;
+    border-width: 0.06px;
+    color: var(--navy-blue);
+}
+
+.sapMText,
+.sapMListTblCell {
+    color: var(--black) !important;
+}
+
+.sapMTitle,
+.sapMLabel,
+.sapUiIcon,
+.sapMPanelHdr,
+.sapMColumnHeader,
+.sapMObjectIdentifierTitle span,
+.sapMColumnHeaderContent {
+    color: var(--navy-blue) !important;
+}
+
+.sapMITBSelected .sapMITBContentArrow {
+    border-bottom-color: var(--blue) !important;
+    height: 9px !important;
+}
+
+.fileReaderPreviewBtn {
+    display: inline-block;
+    /* Yan yana gelmesi için */
+    margin-left: 0.5rem;
+    vertical-align: middle;
+    margin-top: 0 !important;
+}
+
+.fileReaderContainer {
+    display: inline-block;
+    white-space: nowrap;
+}
+
+/* FileUploader'ın genişliğini ayarlayın */
+.fileReaderContainer .sapUiUnifiedFileUploader {
+    display: inline-block;
+    width: auto;
+    /* Veya sabit genişlik verebilirsiniz */
+    vertical-align: middle;
+}

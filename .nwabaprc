@@ -1,0 +1,17 @@
+{
+    "base": "./dist/resources/vesacore",
+    "files": [
+        "library-preload.js",
+        "manifest.json"
+    ],
+    "conn_server": "https://bhfiodeva.bilkent.com.tr:44300",
+    "conn_client" : "100",
+    "conn_user": "D_VESACONS",
+    "conn_password": "Sap123456!",
+    "abap_package": "ZHRVS",
+    "abap_bsp": "ZHRVS_CORE",
+    "abap_transport": "BFDK901475",
+    "abap_bsp_text": "CORE",
+    "conn_usestrictssl" : false,
+    "calcappindex" : true
+}
